@@ -1,0 +1,6 @@
+pyautogui
+pandas
+pyperclip
+pillow
+pyscreeze
+opencv-python
