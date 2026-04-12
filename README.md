@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Drive Mail Automation
 
 Projeto de automação em Python que:
